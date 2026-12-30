@@ -7,7 +7,7 @@
 
 ### Automatic (Recommended)
 
-Download [Setup](https://github.com/verlorengest/BGTANK/releases/download/BGTANK1.0/BGTANK.Setup.exe) and launch.
+Download [BGTANK 1.2](https://github.com/verlorengest/BGTANK/releases/download/BGTANK1.2/BGTANK.exe) and launch. It is portable, no setup needed.
 
 OR,
 Clone the repo,
